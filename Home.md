@@ -12,3 +12,5 @@ Now let us discuss the web pages present on our website and explain how they wer
 * [Individual Books page - This displays the book information the user is looking for in the search bar](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Book-Page)
 
 **Note:** Every page is tested again multiple constraints before making them available to the end-user
+
+Detailed about the [Server](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/SERVER) and [Database](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/DATABASE-AND-SCHEMAS) is also given
