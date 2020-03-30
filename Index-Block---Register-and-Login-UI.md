@@ -1,0 +1,1 @@
+Register component is very key for any website since it gathers the information of the user that is required for the website. Before designing the component, it is essential to do research to understand which fields 
