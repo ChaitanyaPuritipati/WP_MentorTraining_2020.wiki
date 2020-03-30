@@ -7,7 +7,7 @@ Books - Read, Rate, Review is a website which is used to search for a specific b
 User satisfaction is of utmost importance for any website. Maintaining the privacy of the user details and having a good User Experience will increase the popularity to the website and build trust within the people. So while developing the website, User Experience is our main goal. We have included several which will help us maintain user privacy such as user registration before entering into the website. This helps in knowing better about the user and also helps us in authenticating the user and design the content according to his preferences. After registration, User can log in and logout of the website at any time he wishes. Unfortunately, we don't have any guest login as of now(Feature to be updated soon). Once he logs in, we make use of search feature to search for books, then rate, review the books individually
 
 Now let us discuss the web pages present on our website and explain how they were implemented individually
-* Index or root page - It displays Register and Sign blocks
+* [Index or root page - It displays Register and Sign blocks](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Index-Block---Register-and-Login-UI)
 * Home Page - Which displays a search bar for the user to login and also logout button
 * Individual Books page - This displays the book information the user is looking for in the search bar
 
