@@ -12,6 +12,7 @@ The following are the visual elements and the background functionalities of the 
 7. Depending on the drop down selected, the query will be processed by filter_by() message in that particular column.
 8. All the data fetched will be sent back to the home page where the book results will be displayed.
 9. If no results are found, "no results match your query" will be displayed on the home page.
+10. By default, the author option will be selected in the drop down.
 
 ***
 ## **Test-cases**
