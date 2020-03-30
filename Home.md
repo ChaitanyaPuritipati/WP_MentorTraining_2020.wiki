@@ -8,7 +8,7 @@ User satisfaction is of utmost importance for any website. Maintaining the priva
 
 Now let us discuss the web pages present on our website and explain how they were implemented individually
 * [Index or root page - It displays Register and Sign blocks](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Index-Block---Register-and-Login-UI)
-* [Home Page - Which displays a search bar for the user to login and also logout button](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Home-Page)
+* [Home Page - Which displays a search bar along with logout button](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Home-Page)
 * [Individual Books page - This displays the book information the user is looking for in the search bar](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/Book-Page)
 
 **Note:** Every page is tested again multiple constraints before making them available to the end-user
