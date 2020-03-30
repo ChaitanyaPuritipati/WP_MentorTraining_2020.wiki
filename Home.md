@@ -13,4 +13,4 @@ Now let us discuss the web pages present on our website and explain how they wer
 
 **Note:** Every page is tested again multiple constraints before making them available to the end-user
 
-Detailed about the [Server](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/SERVER) and [Database](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/DATABASE-AND-SCHEMAS) is also given
+Detailed description about the [Server](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/SERVER) and [Database](https://github.com/ChaitanyaPuritipati/WP_MentorTraining_2020/wiki/DATABASE-AND-SCHEMAS) is also given
