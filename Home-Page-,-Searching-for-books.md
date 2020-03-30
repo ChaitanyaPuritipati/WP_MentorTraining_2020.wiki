@@ -13,5 +13,21 @@ Home Page is the component where the user can access the search bar tag where he
 9. Then the results are displayed individually using cards. Within the cards, we have details such as book title, author name and year. Each card is a hyperlink and can be redirected to an individual book page
 
 ***
-## **Testing**
-* We should test against ISBN, title and author searches and check if the details are correct or not  
+## **Test-cases**
+* Test-case - Author option is selected in the drop down and user queries a valid author in the database.
+  Expected Behaviour - Books pertaining to the queried author should be displayed
+
+* Test-case - Title option is selected in the drop down and user queries a valid title in the database.
+  Expected Behaviour - Books pertaining to the queried title should be displayed
+
+* Test-case - ISBN option is selected in the drop down and user queries a valid ISBN in the database.
+  Expected Behaviour - Books pertaining to the queried ISBN should be displayed
+
+* Test-case - Author option is selected in the drop down and user queries a invalid author in the database.
+  Expected Behaviour - "No results match your query" should be displayed
+
+* Test-case - Title option is selected in the drop down and user queries a invalid title in the database.
+  Expected Behaviour - "No results match your query" should be displayed
+
+* Test-case - ISBN option is selected in the drop down and user queries a invalid ISBN in the database.
+  Expected Behaviour - "No results match your query" should be displayed 
