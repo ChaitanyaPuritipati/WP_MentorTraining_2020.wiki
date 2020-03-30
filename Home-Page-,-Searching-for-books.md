@@ -8,26 +8,26 @@ Home Page is the component where the user can access the search bar tag where he
 4. We are creating a new search form tag which contains search bar, dropdown and search button
 5. A search bar is an input tag which is of text type and allows the user to enter the text for his search
 6. In the drop-down, we have categories such as ISBN, Title and Author
-7. By default, the drop-down is selected to ISBN. So we will validate if the user entered the text or not. If he enters, we will send the same to "/search" route. In the search method, we will collect the details using request and using the query tag, we will look for the book details in the books table.
+7. By default, the drop-down is selected to Title. So we will validate if the user entered the text or not. If he enters, we will send the same to "/search" route. In the search method, we will collect the details using request and using the query tag, we will look for the book details in the books table.
 8. We will be implementing substring matching here because user may not be sure of exact details. So based on the given partial input, we will make a substring search with the category. 
 9. Then the results are displayed individually using cards. Within the cards, we have details such as book title, author name and year. Each card is a hyperlink and can be redirected to an individual book page
 
 ***
 ## **Test-cases**
-* Test-case - Author option is selected in the drop down and user queries a valid author in the database.
+* Test-case - Author option is selected in the drop-down and user queries a valid author in the database.
   Expected Behaviour - Books pertaining to the queried author should be displayed
 
-* Test-case - Title option is selected in the drop down and user queries a valid title in the database.
+* Test-case - Title option is selected in the drop-down and user queries a valid title in the database.
   Expected Behaviour - Books pertaining to the queried title should be displayed
 
-* Test-case - ISBN option is selected in the drop down and user queries a valid ISBN in the database.
+* Test-case - ISBN option is selected in the drop-down and user queries a valid ISBN in the database.
   Expected Behaviour - Books pertaining to the queried ISBN should be displayed
 
-* Test-case - Author option is selected in the drop down and user queries a invalid author in the database.
+* Test-case - Author option is selected in the drop-down and user queries an invalid author in the database.
   Expected Behaviour - "No results match your query" should be displayed
 
-* Test-case - Title option is selected in the drop down and user queries a invalid title in the database.
+* Test-case - Title option is selected in the drop-down and user queries an invalid title in the database.
   Expected Behaviour - "No results match your query" should be displayed
 
-* Test-case - ISBN option is selected in the drop down and user queries a invalid ISBN in the database.
+* Test-case - ISBN option is selected in the drop-down and user queries an invalid ISBN in the database.
   Expected Behaviour - "No results match your query" should be displayed 
