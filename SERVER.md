@@ -8,4 +8,4 @@ The server is a very key component in running websites. A server should be capab
 4. we have used login sessions to authenticate the users. Also, we have implemented a login manager module in the flask_login module. It provided the services of storing current_user, logout_user, login_required etc..
 5. We have used redirect module in flask to redirect to different pages based on the authentication
 6. We have imported bcrypt module to do encryption for the password as we believe user security is more important
- 
+7. We have stored the book details by running separate python script which connects to the database and add the books to books table
