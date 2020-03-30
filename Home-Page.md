@@ -2,7 +2,7 @@ Home Page is the component where the user can access the search bar tag where he
 
 ***
 ## **Implementation**
-1. Before entering the home URL i.e("/welcome"), we need to authenticate the user. We can do that using by either sessions or login manager present in the flask_login module. 
+1. Before entering the home URL i.e("/welcome"), we need to authenticate the user. We can do that using by either sessions or login manager present in the flask_login module. I have implemented using login manager within flask_login module
 2. After login with the right credentials, we can create a session variable using the user variables. Then we can access this session variables even if the user closes the website and opens it again. So now before entering the home URL, we can check there if the session variable is created or not. If it is not, we can redirect to login UI page.
 3. The above process can be applied before calling the log out from the logout button. Because the user can't log out without signing in.  
 4. We are creating a new search form tag which contains search bar, dropdown and search button
