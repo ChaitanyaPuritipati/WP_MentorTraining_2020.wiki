@@ -2,7 +2,7 @@ Book Page, is the component to display the book details clearly. Here the user w
 
 ***
 ## **Implementation**
-1. First hen we click on the card hyperlink, we will send the specific book data to book page URL. 
+1. First then we click on the card hyperlink, we will send the specific book data to book page URL. 
 2. In the book method, we will display the data within a container.
 3. Using the jinjatag syntax, I will be passing the book data to the book.html. In the container above, I will display the title on the top. Below that, I will display the author to one corner of the title and year to the other corner. Below that, I will display the average rating given to the book. Next to that, I will display any reviews or comments given by the user
 4. Format to the review is to display a box containing name, then rating and review below. Also, we will display the time stamp given by the user 
