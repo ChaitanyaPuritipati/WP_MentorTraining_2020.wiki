@@ -14,6 +14,21 @@ The following are the visual elements and the background functionalities of the 
 9. If no results are found, "no results match your query" will be displayed on the home page.
 
 ***
-## **Testing**
-* If the Users are trying to access directly the book page with inappropriate book details, so we need to handle unauthorized access
-* If the website is displaying the content within the window or UI is appropriate
+## **Test-cases**
+Test-case - Author option is selected in the drop down and user queries a valid author in the database.
+Expected Behaviour - Books pertaining to the queried author should be displayed
+
+Test-case - Title option is selected in the drop down and user queries a valid title in the database.
+Expected Behaviour - Books pertaining to the queried title should be displayed
+
+Test-case - ISBN option is selected in the drop down and user queries a valid ISBN in the database.
+Expected Behaviour - Books pertaining to the queried ISBN should be displayed
+
+Test-case - Author option is selected in the drop down and user queries a invalid author in the database.
+Expected Behaviour - "No results match your query" should be displayed
+
+Test-case - Title option is selected in the drop down and user queries a invalid title in the database.
+Expected Behaviour - "No results match your query" should be displayed
+
+Test-case - ISBN option is selected in the drop down and user queries a invalid ISBN in the database.
+Expected Behaviour - "No results match your query" should be displayed
